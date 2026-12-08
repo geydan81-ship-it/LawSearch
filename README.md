@@ -1,11 +1,16 @@
-# LawSearch · 法律法规检索
+# LawSearch · 中国大陆法律法规检索
 
-一款**完全离线**的中文法律法规阅读器，覆盖 **1,874 部**法规、**69,694 条**条文，
+一款**完全离线**的**中国大陆法律法规**阅读器，覆盖 **4,628 部**法规、约 **17 万条**条文，
 支持中文全文检索、收藏与阅读位置记忆。无需联网即可使用全部功能。
 
+> **数据范围 / Scope**：仅收录**中国大陆**（中华人民共和国）法律法规、司法解释及部门规章，
+> **不包含**香港特别行政区、澳门特别行政区及台湾地区法规。
+> **Mainland China only** — does NOT include Hong Kong SAR, Macau SAR, or the Taiwan region.
+
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Android-blue)
-![Laws](https://img.shields.io/badge/laws-1%2C874-brightgreen)
-![Articles](https://img.shields.io/badge/articles-69%2C694-brightgreen)
+![Laws](https://img.shields.io/badge/laws-4%2C628-brightgreen)
+![Articles](https://img.shields.io/badge/articles-167%2C878-brightgreen)
+![Scope](https://img.shields.io/badge/laws-Mainland%20China%20only-red)
 ![License](https://img.shields.io/badge/code-Apache--2.0-blue)
 
 ---
@@ -14,22 +19,32 @@
 
 | 平台 | 仓库 | 状态 |
 |---|---|---|
-| **Android** | [LawSearch-Android](https://github.com/geydan81-ship-it/LawSearch-Android) | 🔄 1.1.2RC |
-| **桌面版** | LawSearch-Desktop | 🚧 开发中 |
+| **Android** | [LawSearch-Android](https://github.com/geydan81-ship-it/LawSearch-Android) | ✅ v1.1.3RC |
+| **Windows 桌面版** | [LawSearch-Desktop](https://github.com/geydan81-ship-it/LawSearch-Desktop) | 🚧 开发中（macOS 风格 UI，Windows 应用） |
 
-> **桌面版是 Windows 应用**，采用 macOS 风格界面设计。目前仍在开发中，暂未发布。
->
 > 各平台独立维护，互不依赖。法规数据在两端保持一致。
 
-### 两个版本的区别
+> **关于桌面版**：它是 **Windows 应用**，只是采用 macOS 风格的界面设计，
+> **不需要 macOS 系统**。
 
-| | Android | 桌面版 |
-|---|---|---|
-| **AI 问答** | ❌ 纯离线检索 | ✅ 本地 Ollama 模型 |
-| **数据更新** | 内置 1,874 部 | 可在线更新 |
-| **文档导入** | ❌ | ✅ PDF / DOCX / EPUB / PPTX |
-| **体积** | 约 7 MB | 安装器 200 KB + 运行时按需下载 |
-| **定位** | 随身离线查阅 | 深度检索助手 |
+---
+
+## 数据范围
+
+本应用收录的是**中国大陆**（中华人民共和国）的法律、行政法规、司法解释等规范性文件。
+
+| | 类别 | 部数 |
+|---|---|---:|
+| ✅ 包含 | 宪法 | 8 |
+| ✅ 包含 | 法律 | 439 |
+| ✅ 包含 | 行政法规 | 876 |
+| ✅ 包含 | 司法解释 | 551 |
+| ✅ 包含 | 部门规章 | 2,754 |
+| ❌ **不包含** | 香港特别行政区法律 | — |
+| ❌ **不包含** | 澳门特别行政区法律 | — |
+| ❌ **不包含** | 台湾地区法规 | — |
+
+数据来源：[国家法律法规数据库](https://flk.npc.gov.cn/)（全国人大常委会办公厅主办）。
 
 ---
 
@@ -37,8 +52,8 @@
 
 ### 📚 完整的离线法规库
 
-- **1,874 部**法规、**69,694 条**条文，约 **717 万字**正文，全部随应用打包
-- 分类：宪法 8 / 法律 439 / 行政法规 876 / 司法解释 551
+- **4,628 部**法规、约 **17 万条**条文，全部随应用打包
+- 分类：宪法 8 / 法律 439 / 行政法规 876 / 司法解释 551 / **部门规章 2,754**
 - 按「编 / 分编 / 章 / 节 / 条」完整还原层级结构，支持章节折叠
 - 首次安装后完全离线，**无任何后台网络请求**
 
@@ -84,9 +99,9 @@
 
 | 项目 | 数值 |
 |---|---:|
-| 法规总数 | 1,874 部 |
-| 条文总数 | 69,694 条 |
-| 正文汉字数 | 7,173,071 字 |
+| 法规总数 | 4,628 部 |
+| 条文总数 | 167,878 条 |
+| 正文汉字数 | 19,862,116 字 |
 
 数据经过系统性质量审计，报告见各仓库的 `docs/` 目录：
 
@@ -133,3 +148,73 @@
 
 本项目仅供**学习、查阅与研究**使用，不构成法律意见，不能替代专业法律咨询。
 涉及实际法律问题，请咨询执业律师或以[国家法律法规数据库](https://flk.npc.gov.cn/)的官方文本为准。
+
+本项目**仅覆盖中国大陆（中华人民共和国）法律法规**，不适用于香港特别行政区、
+澳门特别行政区及台湾地区。
+
+---
+
+## English
+
+**LawSearch** is a **completely offline** reader for **laws and regulations of
+Mainland China** (中华人民共和国法律法规), covering **4,628 statutes** and
+**167,878 articles**.
+
+### Scope
+
+**Mainland China only.** Does **not** include the laws of Hong Kong SAR,
+Macau SAR, or the Taiwan region.
+
+| | Category | Count |
+|---|---|---:|
+| ✅ | Constitution | 8 |
+| ✅ | Statutes (法律) | 439 |
+| ✅ | Administrative regulations (行政法规) | 876 |
+| ✅ | Judicial interpretations (司法解释) | 551 |
+| ✅ | Departmental rules (部门规章) | 2,754 |
+| ❌ | Hong Kong SAR laws | — |
+| ❌ | Macau SAR laws | — |
+| ❌ | Taiwan region statutes | — |
+
+### Platforms
+
+| Platform | Repository | Status |
+|---|---|---|
+| **Android** | [LawSearch-Android](https://github.com/geydan81-ship-it/LawSearch-Android) | ✅ v1.1.3RC |
+| **Desktop** (Windows) | [LawSearch-Desktop](https://github.com/geydan81-ship-it/LawSearch-Desktop) | 🚧 In development |
+
+> The desktop version is a **Windows application** with a macOS-style UI —
+> it does **not** require macOS.
+
+### Features
+
+- **Fully offline** — no network requests, no account, no tracking
+- **Chinese full-text search** via bigram tokenization on SQLite FTS4
+- Themed UI (Liquid Glass on Android, macOS-style on Desktop)
+- Bookmarks, reading progress, search history
+- Statute validity status (in force / amended / revised / repealed)
+
+### Data source
+
+- **[National Laws and Regulations Database](https://flk.npc.gov.cn/)**
+  (国家法律法规数据库), maintained by the NPC Standing Committee of the PRC
+- Structured by **[LawRefBook/Laws](https://github.com/LawRefBook/Laws)**
+
+Per **Article 5 of the Copyright Law of the PRC**, laws, administrative
+regulations and other documents of a legislative, administrative or judicial
+nature are **not protected by copyright**.
+
+> The texts may contain transcription errors or outdated versions. This project
+> **does not constitute legal advice**. Always refer to the official database
+> for authoritative texts.
+
+### License
+
+Code: [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) ·
+Data: official documents, not subject to copyright ·
+Third-party notices: see each repository's `NOTICE`.
+
+### Author
+
+- GitHub: [@geydan81-ship-it](https://github.com/geydan81-ship-it)
+- Bilibili: [673364404](https://space.bilibili.com/673364404)
